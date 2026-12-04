@@ -2,7 +2,7 @@
 
 # Wisher7274
 
-> *Nothing But Wish*
+> *为美好的世界献上Code！*
 
 [![Website](https://img.shields.io/badge/🌐_Blog-wisherblog-ff69b4?style=for-the-badge)](https://blog.wisher0x7d7.icu/)
 
@@ -20,10 +20,10 @@
 - 水代码混贡献
 - 个人项目烂尾
 
-- Undergrad student majoring in Software Engineering.
+- A stupid CSer. Undergrad student majoring in Software Engineering.
 - A terrible vibecoder; free labor for open-source projects; an idiot who crashes at the mere sight of algorithms; a former indie game dev (fake).
 - Proficient in writing "Hello World" in C, C++, C#, Java, Kotlin, Python, Go, Rust, and JS/TS; Master of entering and exiting Vim; Extensive experience in uninstalling various Linux distros.
-- No fixed tech stack.
+- Messy tech stack.
 - Surface-level dabbling in every field. 
 - Submitting garbage code to farm contributions.
 - Abandoning my own personal projects.
